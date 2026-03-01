@@ -1,0 +1,16 @@
+[package]
+name = "fiber_tray"
+version = "1.0.0"
+edition = "2021"
+authors = ["Biacca"]
+description = "Lanciatore e Icona di sistema per Fiber Guard IA"
+
+[dependencies]
+# La libreria per creare l'icona vicino all'orologio
+tray-icon = "0.14.3"
+
+# Serve per caricare il tuo file .png del radar
+image = "0.24.9"
+
+# Il "motore" leggerissimo che tiene il programma acceso
+tao = "0.24"
